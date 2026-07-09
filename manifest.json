@@ -1,0 +1,37 @@
+{
+  "business": "Handz On Barbers",
+  "vertical": "barber",
+  "category": "Barbershop",
+  "city": "Brooklyn Park MN",
+  "slug": "handz-on-barbers",
+  "art_direction": "Slate + teal modern cut; refined serif + clean body",
+  "theme_key": "slate-teal",
+  "layout_variant": 2,
+  "colors": {
+    "ink": "#1A2228",
+    "paper": "#F3F6F7",
+    "accent": "#1FA7A0",
+    "secondary": "#F0A202"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(763) 566-2355",
+    "address": "1444 85th Ave N, Brooklyn Park MN 55444",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
